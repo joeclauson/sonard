@@ -1,7 +1,7 @@
 ### Description
 Poor Man's Resilience. How far can I take a single binary to never fail? Let's see!
 
-Oh, and this service ingested data from an ASI stream, allowing for real-time monitoring of vessels.
+Oh, and this service ingested data from an AIS stream, allowing for real-time monitoring of vessels.
 
 ### To Do
 * Actor Model foundation
